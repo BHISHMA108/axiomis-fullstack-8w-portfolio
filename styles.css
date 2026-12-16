@@ -9,7 +9,6 @@
   font-family: "Waldenburg", sans-serif;
 }
 
-
 @font-face {
   font-family: "Waldenburg";
   src: url("./fonts/KMRWaldenburg-Book.ttf") format("truetype");
@@ -17,13 +16,11 @@
   font-weight: 400;
 }
 
-
 /* ==============================
    DARK MODE (DEFAULT)
 ============================== */
 
 :root {
-
   color-scheme: light;
 
   --primary-color: #000000;
@@ -37,7 +34,6 @@
   --accent-color: #2563eb;
   --card-background: #f2f3f7;
   --border-color: #dddddd;
-
 }
 
 /* ==============================
@@ -45,7 +41,7 @@
 ============================== */
 
 .dark-mode {
-    color-scheme: dark;
+  color-scheme: dark;
 
   --primary-color: #ffffff;
   --secondary-color: #2563eb;
@@ -59,7 +55,6 @@
   --card-background: #111111;
   --border-color: #262626;
 }
-
 
 html {
   scroll-padding-top: 90px;
@@ -241,7 +236,9 @@ section {
   text-decoration: none;
   font-weight: 600;
   border-radius: 10px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 
 #hero-text a:hover {
@@ -295,7 +292,9 @@ section {
   flex-direction: column;
   justify-content: center;
   gap: 8px;
-  transition: border-color 0.25s ease, transform 0.25s ease;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
 }
 
 #achievements > div:hover {
@@ -306,6 +305,49 @@ section {
 #achievements h2 {
   font-size: 2.2rem;
   color: var(--secondary-color);
+}
+
+/* ==============================
+   SKILLS SECTION
+============================== */
+
+#skills {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+#skills-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.skill-category {
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  background-color: var(--card-background);
+}
+
+.skill-category h2 {
+  margin-bottom: 18px;
+  font-size: 1.5rem;
+}
+
+.skill-category ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+.skill-category li {
+  padding: 9px 16px;
+  border-radius: 8px;
+  background-color: var(--secondary-color);
+  color: #ffffff;
+  font-size: 0.95rem;
 }
 
 /* ==============================
@@ -438,7 +480,9 @@ strong {
   border-radius: 16px;
   background-color: var(--card-background);
   word-break: break-word;
-  transition: border-color 0.25s ease, transform 0.25s ease;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .contact-item:hover {
@@ -477,4 +521,66 @@ footer {
 footer p {
   margin-top: 12px;
   opacity: 0.8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  #home {
+    padding: 110px 28px 40px;
+  }
+
+  #hero-div {
+    flex-direction: column-reverse;
+    gap: 28px;
+    text-align: center;
+  }
+
+  #hero-text {
+    align-items: center;
+  }
+
+  #hero-div img {
+    width: 220px;
+    max-height: 280px;
+  }
+
+  #home {
+    background-image: url("./assets/responsive_hero_background_image.jpg");
+  }
+
+  #skills-container,
+  #projects-container,
+  #experience-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 12px;
+  }
+
+  section {
+    padding: 64px 12px;
+  }
+
+  #home {
+    padding: 120px 20px 32px;
+    border-radius: 18px;
+  }
+
+  #nav-elements ul {
+    gap: 14px;
+    padding: 10px 16px;
+  }
+
+  #nav-elements ul li a {
+    font-size: 0.9rem;
+  }
+
+  #theme-toggle {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
 }

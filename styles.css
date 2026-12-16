@@ -6,7 +6,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Waldenburg", sans-serif;
 }
+
+
+@font-face {
+  font-family: "Waldenburg";
+  src: url("./fonts/KMRWaldenburg-Book.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+}
+
 
 /* ==============================
    DARK MODE (DEFAULT)
@@ -29,6 +39,8 @@
   --border-color: #dddddd;
 
 }
+
+
 
 
 html {

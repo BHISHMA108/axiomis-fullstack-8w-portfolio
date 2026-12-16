@@ -40,7 +40,25 @@
 
 }
 
+/* ==============================
+   DARK MODE
+============================== */
 
+.dark-mode {
+    color-scheme: dark;
+
+  --primary-color: #ffffff;
+  --secondary-color: #2563eb;
+  --background-color: #000000;
+  --nav-background: rgba(15, 23, 42, 0.68);
+  --nav-border: rgba(255, 255, 255, 0.14);
+  --nav-link-color: #f8fafc;
+  --nav-link-hover: #2563eb;
+  --text-color: #ffffff;
+  --accent-color: #2563eb;
+  --card-background: #111111;
+  --border-color: #262626;
+}
 
 
 html {

@@ -307,7 +307,6 @@ section {
   font-size: 2.2rem;
   color: var(--secondary-color);
 }
-
 /* ==============================
    SKILLS SECTION
 ============================== */
@@ -318,9 +317,54 @@ section {
   gap: 32px;
 }
 
+#skills h1 {
+  color: var(--primary-color);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.2;
+}
+
+#skills-root {
+  width: 100%;
+}
+
 #skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.skill-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-filters button {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background-color: var(--card-background);
+  color: var(--text-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-filters button:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.skill-filters button[aria-pressed="true"] {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+  color: #ffffff;
+}
+
+.skill-categories-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -329,11 +373,13 @@ section {
   border-radius: 16px;
   border: 1px solid var(--border-color);
   background-color: var(--card-background);
+  color: var(--text-color);
 }
 
 .skill-category h2 {
   margin-bottom: 18px;
-  font-size: 1.5rem;
+  font-size: 1.35rem;
+  color: var(--primary-color);
 }
 
 .skill-category ul {
@@ -349,8 +395,36 @@ section {
   background-color: var(--secondary-color);
   color: #ffffff;
   font-size: 0.95rem;
+  line-height: 1.2;
 }
 
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .skill-categories-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  #skills {
+    gap: 20px;
+  }
+
+  .skill-category {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .skill-category h2 {
+    font-size: 1.2rem;
+    margin-bottom: 14px;
+  }
+
+  .skill-category li {
+    padding: 7px 13px;
+    font-size: 0.875rem;
+  }
+}
 /* ==============================
    PROJECTS SECTION
 ============================== */

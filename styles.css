@@ -182,7 +182,7 @@ section {
   min-height: calc(100vh - 40px);
   display: flex;
   align-items: center;
-  background-image: url("./assets/uday dev.png");
+  background-image: url("https://res.cloudinary.com/dst3yuj1w/image/upload/v1797502724/uday_dev_havj5v.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -546,7 +546,7 @@ footer p {
   }
 
   #home {
-    background-image: url("./assets/responsive_hero_background_image.jpg");
+    background-image: url("https://res.cloudinary.com/dst3yuj1w/image/upload/v1797502719/responsive_hero_background_image_zm0mas.jpg");
   }
 
   #skills-container,

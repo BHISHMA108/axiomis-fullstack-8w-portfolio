@@ -11,7 +11,8 @@
 
 @font-face {
   font-family: "Waldenburg";
-  src: url("./fonts/KMRWaldenburg-Book.ttf") format("truetype");
+  src: url("https://res.cloudinary.com/dst3yuj1w/raw/upload/v1797503214/KMRWaldenburg-Book_azvxyy.ttf")
+    format("truetype");
   font-style: normal;
   font-weight: 400;
 }

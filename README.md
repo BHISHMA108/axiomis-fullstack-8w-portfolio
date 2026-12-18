@@ -68,15 +68,6 @@ No Node.js installation, `npm`, or build step is required to run this project lo
 
 ---
 
-## Documentation & Capstone Deliverables
-
-- [AI Prompt Log](./docs/ai_prompt_log.md) — Chronological 5-stage log documenting goals, prompts, AI guidance, revisions, outcomes, and key learnings (`docs/ai_prompt_log.md`).
-- [Code Walkthrough](./docs/code_walkthrough.md) — First-person walkthrough of five core HTML, CSS, JavaScript, and React sections (`docs/code_walkthrough.md`).
-- [Project Report](./docs/project_report.md) — Full technical report covering static architecture, Cloudinary asset delivery, CDN-based React/Lenis integration, and GitHub Pages deployment (`docs/project_report.md`).
-- [Presentation Slides](./docs/presentation_slides.md) — 10-slide presentation outline with speaker notes (`docs/presentation_slides.md`).
-
----
-
 ## Author / Contact
 
 - **Name:** Uday Dandekar

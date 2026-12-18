@@ -1,4 +1,4 @@
-# Uday Dandekar — Personal Portfolio Website
+# Uday Dandekar Personal Portfolio Website
 
 A personal developer portfolio website built for the **"Build Yourself: AI-Assisted Personal Portfolio Website"** capstone project at Axiomis Technologies. It showcases Uday Dandekar's projects, work experience, achievements, and technical skills using a zero-build static architecture that pairs semantic HTML5, CSS3, and Vanilla JavaScript with an embedded React component (`components/SkillsList.jsx`), CDN-delivered libraries, and Cloudinary-hosted media.
 
@@ -7,6 +7,7 @@ A personal developer portfolio website built for the **"Build Yourself: AI-Assis
 ## Live Demo & Repository Links
 
 - **Live Website (GitHub Pages):** [https://bhishma108.github.io/axiomis-fullstack-8w-portfolio/](https://bhishma108.github.io/axiomis-fullstack-8w-portfolio/)
+- **Demo Video Link:** [https://www.loom.com/share/ca9f90f7d17f465f88cd8f3b3907cc70](https://www.loom.com/share/ca9f90f7d17f465f88cd8f3b3907cc70)
 - **GitHub Repository:** [https://github.com/BHISHMA108/Uday_Dandekar_Portfolio](https://github.com/BHISHMA108/Uday_Dandekar_Portfolio)
 
 ---

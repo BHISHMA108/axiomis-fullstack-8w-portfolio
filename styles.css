@@ -759,7 +759,6 @@ footer p {
     grid-template-columns: 1fr;
   }
 }
-
 @media (max-width: 600px) {
   body {
     padding: 0 12px;
@@ -769,26 +768,33 @@ footer p {
     padding: 64px 12px;
   }
 
+  header {
+    padding: 10px 10px;
+  }
+
   #home {
-    padding: 120px 20px 32px;
+    padding: 140px 20px 32px; /* Extra top space so wrapped nav doesn't cover hero text */
     border-radius: 18px;
   }
 
   #nav-elements {
-    display : none;
+    width: 100%;
   }
 
   #nav-elements ul {
-    gap: 14px;
-    padding: 10px 16px;
+    width: 100%;
+    gap: 8px 14px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    justify-content: center;
   }
 
   #nav-elements ul li a {
-    font-size: 0.9rem;
+    font-size: 0.85rem;
   }
 
   #theme-toggle {
-    padding: 8px 14px;
-    font-size: 0.85rem;
+    padding: 6px 12px;
+    font-size: 0.8rem;
   }
 }

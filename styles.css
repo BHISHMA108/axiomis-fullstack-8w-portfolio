@@ -1,6 +1,4 @@
-/* ==============================
-   GLOBAL STYLES
-============================== */
+/* GLOBAL STYLES */
 
 * {
   margin: 0;
@@ -17,9 +15,7 @@
   font-weight: 400;
 }
 
-/* ==============================
-   DARK MODE (DEFAULT)
-============================== */
+/* LIGHT MODE */
 
 :root {
   color-scheme: light;
@@ -37,9 +33,7 @@
   --border-color: #dddddd;
 }
 
-/* ==============================
-   DARK MODE
-============================== */
+/* DARK MODE */
 
 .dark-mode {
   color-scheme: dark;
